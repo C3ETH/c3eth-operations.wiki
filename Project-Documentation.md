@@ -1,1 +1,0 @@
-C3ETH Compensation Plan Q2 2022.
