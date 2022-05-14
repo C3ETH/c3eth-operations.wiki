@@ -76,8 +76,6 @@ Catalyst [Proposal]
 
 Catalyst [Challenge Team]
 
-Catalyst [Proposal]
-
 Event [Townhall]
 
 Meeting [Team Checkin]
